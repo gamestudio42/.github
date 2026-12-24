@@ -36,7 +36,7 @@
 
 ## Find your next world
 
-Grow a coffee farm into a village, hold a city against the horde, march one column across a country, scavenge a street before night, fly a ship that keeps its speed, plan a new district, keep the neon alive, follow a wandering spring or build an adventure one block at a time. Pick a world and start playing.
+Grow a coffee farm into a village, hold a city against the horde, fly a helicopter over the Amazon, carry cargo along a river, run a highway post in the early 1990s, spray a season of fields, scavenge a street before night, fly a ship that keeps its speed, plan a new district, keep the neon alive, follow a wandering spring or build an adventure one block at a time. Pick a world and start playing.
 
 ### Vazante — Hold the city. Take the rifle.
 
@@ -160,19 +160,98 @@ English, Portuguese, Spanish, French and German interface. Game code: AGPL-3.0-o
 
 <sub>Real gameplay from the projects. Sítio, Urbe, Neo Urbe, Urbe Oasis and Vazante support English, Portuguese, Spanish, French and German. MineBoss currently has a Portuguese player interface.</sub>
 
-### Prestes — One column against a whole country.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Build your sections from period rosters, deploy them on hand-drawn battlefields and fight for the objectives under fog of war. The campaign follows the Coluna Prestes from 1922 to 1927.
+<h3><a href="https://github.com/gamestudio42/retomada">Retomada</a></h3>
+<p><strong>Fly the helicopter. Command the teams.</strong></p>
 
-<a href="https://gamestudio42.github.io/prestes/">
-  <img src="https://raw.githubusercontent.com/gamestudio42/prestes/main/docs/screenshots/battle.jpg" width="920" alt="Prestes gameplay: the battle HUD over a farm by a river, with sections, orders and the map">
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/gamestudio42/wakalaki">WAKALAKI</a></h3>
+<p><strong>A vida é o rio.</strong></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://gamestudio42.com.br/retomada/">
+  <img src="https://raw.githubusercontent.com/gamestudio42/retomada/main/docs/screenshots/cover.jpg" width="440" alt="Retomada title: the name in vine-covered letters over a river at sunset, with a helicopter crossing the sky">
 </a>
+<p>Fly the helicopter, find illegal mines, timber camps and animal traps, and command the environmental teams over the Amazon forest. Low-poly 3D in the browser. AGPL-3.0.</p>
 
-**Historical real-time tactics · Deploy, then fight · Map editor**
+</td>
+<td width="50%" valign="top">
 
-[**Play Prestes →**](https://gamestudio42.github.io/prestes/) · [Source code](https://github.com/gamestudio42/prestes)
+<a href="https://gamestudio42.com.br/wakalaki/">
+  <img src="https://raw.githubusercontent.com/gamestudio42/wakalaki/main/docs/screenshots/cover.jpg" width="440" alt="WAKALAKI title: a paddler on a blue river between dark trees, under a red sky">
+</a>
+<p>Carry passengers, parcels and cargo between riverside communities on a river inspired by the Madeira. Low-poly 3D in the browser. AGPL-3.0.</p>
 
-Portuguese and English interface. Eight campaign chapters, opened in order, and skirmish.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<p><a href="https://gamestudio42.com.br/retomada/"><strong>Play Retomada →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/gamestudio42/retomada">Source code</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<p><a href="https://gamestudio42.com.br/wakalaki/"><strong>Play WAKALAKI →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/gamestudio42/wakalaki">Source code</a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/gamestudio42/3vias">Três Vias</a></h3>
+<p><strong>Run the post. Own the mountain road.</strong></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/gamestudio42/brasas">BRasas</a></h3>
+<p><strong>Spray the plots. Pay the debt.</strong></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://gamestudio42.com.br/3vias/">
+  <img src="https://raw.githubusercontent.com/gamestudio42/3vias/main/docs/screenshots/cover.jpg" width="440" alt="Três Vias title: the yellow 3, a ticket pad and a mountain highway">
+</a>
+<p>Command a highway patrol post on a mountain stretch in a Brazil of the early 1990s. PS1-style 3D in the browser. AGPL-3.0.</p>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://gamestudio42.com.br/brasas/">
+  <img src="https://raw.githubusercontent.com/gamestudio42/brasas/main/docs/screenshots/cover.jpg" width="440" alt="BRasas: Dona Dulce hands Juvenal the Seriema for his hiring test">
+</a>
+<p>Brazilian agricultural aviation in 1986, in 2D pixel art in the browser. Fly the Seriema, spray the plots, dodge the eucalyptus and pay off your debts. AGPL-3.0.</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<p><a href="https://gamestudio42.com.br/3vias/"><strong>Play Três Vias →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/gamestudio42/3vias">Source code</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<p><a href="https://gamestudio42.com.br/brasas/"><strong>Play BRasas →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/gamestudio42/brasas">Source code</a></p>
+
+</td>
+</tr>
+</table>
+
+<sub>Retomada, WAKALAKI, Três Vias and BRasas currently have a Portuguese player interface.</sub>
 
 <table>
 <tr>
@@ -317,6 +396,20 @@ A peaceful block world in the browser. Paint pixel art on the walls, place and r
 
 [**Play Coelhinho Craft Pintar →**](https://gamestudio42.github.io/coelhinho-craft-pintar/) · [Source code](https://github.com/gamestudio42/coelhinho-craft-pintar)
 
+### BunnyCraft Together — Paint, build, and play together.
+
+A peaceful block world in the browser, based on Coelhinho Craft Pintar. Paint walls, place and remove blocks, and open an online room so two people can play together from a shared link. There are no monsters, no fights and no scares. The words on screen are Brazilian Portuguese.
+
+<a href="https://gamestudio42.com.br/bunnycraft-together/">
+  <img src="https://raw.githubusercontent.com/gamestudio42/bunnycraft-together/main/docs/readme/aventura.png" width="920" alt="BunnyCraft Together gameplay: a first-person block world with a golden hammer, trees and a dirt cliff">
+</a>
+
+**Peaceful block building · Wall painting · Online room by link**
+
+[**Play BunnyCraft Together →**](https://gamestudio42.com.br/bunnycraft-together/) · [Source code](https://github.com/gamestudio42/bunnycraft-together)
+
+Based on Coelhinho Craft Pintar. MIT license.
+
 ### More room to experiment: Plot 42
 
 [**Plot 42**](https://github.com/gamestudio42/plot42) is a store-style lobby plus three small browser games:
@@ -384,13 +477,13 @@ The lobby links out to the standalone Urbe, Neo Urbe, Urbe Oasis, Vazante and S�
 
 ## Made to play. Open to possibility.
 
-We build games around systems you can explore: a coffee farm becoming a village, a growing city, a fragile water supply, a world made of blocks, a city held together by squads and supply lines, a neighbourhood that hears every shot, a colony that scavenges by day, a ship that only slows when a thruster fires, a column that pays for every order with a march. The same curiosity that makes them fun to play makes them interesting to take apart.
+We build games around systems you can explore: a coffee farm becoming a village, a growing city, a fragile water supply, a world made of blocks, a city held together by squads and supply lines, a neighbourhood that hears every shot, a colony that scavenges by day, a ship that only slows when a thruster fires, a helicopter over the Amazon, a river that carries the villages, a highway post in the early 1990s and a crop duster over the Cerrado. The same curiosity that makes them fun to play makes them interesting to take apart.
 
 - **Start with a browser tab.** The featured games are free to play, with no installation required.
 - **Look inside.** Each featured game has public source code under its own license; check its repository for code, asset and dependency terms. Read how a mechanic works, change the rules or build your own variation.
 - **Build in the open.** Follow commits, report what you find and help shape the next change.
 
-Most featured games use **TypeScript**. **PixiJS** draws Sítio and the Urbe games. **Three.js** draws MineBoss, Vazante, Afterfall, Void Frontier, Void Dominion, Coelhinho Craft Pintar and Prestes. Dead Sector uses **Phaser**. Noosphere is **React** and a canvas. ASCII Racing, Game Studio Kids and Game Studio Teen are plain **JavaScript**, with no build step. Sítio, Vazante and Prestes combine a React interface with a deterministic simulation in a **Web Worker**. The Urbe city simulations run in a **Web Worker**, keeping simulation work separate from the interface. Afterfall, Void Frontier and Void Dominion keep a deterministic TypeScript simulation apart from the Three.js view and the React interface. Dead Sector does the same with Phaser and an HTML interface.
+Most featured games use **TypeScript**. **PixiJS** draws Sítio and the Urbe games. **Three.js** draws MineBoss, Vazante, Afterfall, Void Frontier, Void Dominion, Coelhinho Craft Pintar, BunnyCraft Together, Retomada, WAKALAKI, Três Vias and BRasas. Dead Sector uses **Phaser**. Noosphere is **React** and a canvas. ASCII Racing, Game Studio Kids and Game Studio Teen are plain **JavaScript**, with no build step. Retomada and WAKALAKI are **JavaScript** with Three.js. Sítio and Vazante combine a React interface with a deterministic simulation in a **Web Worker**. The Urbe city simulations run in a **Web Worker**, keeping simulation work separate from the interface. Afterfall, Void Frontier and Void Dominion keep a deterministic TypeScript simulation apart from the Three.js view and the React interface. Dead Sector does the same with Phaser and an HTML interface.
 
 ## Your project can grow with the community
 
@@ -463,7 +556,6 @@ Star the projects you enjoy, follow their commits and come back to see what grow
 Criamos jogos independentes e de código aberto para mentes curiosas. Jogue de graça no navegador ou no desktop (Snap Store), com celular a caminho, descubra como tudo funciona e crie com a gente.
 
 - [**Vazante**](https://gamestudio42.github.io/vazante/) — comande esquadrões, mantenha as rotas de suprimentos e defenda Porto Velário contra a horda. Sete missões de campanha e sobrevivência no mapa da cidade. Interface em cinco idiomas.
-- [**Prestes**](https://gamestudio42.github.io/prestes/) — uma coluna contra um país inteiro. Monte seções de época, posicione-as no campo e lute pelos objetivos sob névoa de guerra. Campanha em oito capítulos e escaramuça. Interface em português e inglês.
 - [**Sítio**](https://gamestudio42.github.io/sitio/) — cultive café, organize o trabalho das famílias e transforme uma fazenda em vila. Interface em cinco idiomas.
 - [**Urbe Oasis**](https://gamestudio42.github.io/urbe-oasis/) — água, sombra e caravanas sustentam sua cidade de adobe no deserto.
 - [**Neo Urbe**](https://gamestudio42.github.io/neo-urbe/) — erga um horizonte de neon e mantenha as redes da cidade vivas.
@@ -476,11 +568,16 @@ Criamos jogos independentes e de código aberto para mentes curiosas. Jogue de g
 - [**ASCII Racing**](https://gamestudio42.github.io/ascii-racing/) — corrida de combate isométrica desenhada só com caracteres. Três rivais, três voltas. Cinco idiomas.
 - [**Noosphere**](https://gamestudio42.github.io/noosphere/) — plante ideias e veja-as se ligarem em híbridos. Campanha em cinco capítulos ou modo livre. Interface em inglês.
 - [**Coelhinho Craft Pintar**](https://gamestudio42.github.io/coelhinho-craft-pintar/) — mundo de blocos pacífico: pinte, construa e dê cenouras a um coelho branco. Sem monstros. Português.
+- [**BunnyCraft Together**](https://gamestudio42.com.br/bunnycraft-together/) — construa e pinte em blocos no navegador, com sala online para jogar juntos por link. Baseado no Coelhinho Craft Pintar. Português.
+- [**Retomada**](https://gamestudio42.com.br/retomada/) — pilote o helicóptero, encontre garimpos, madeireiras e armadilhas e comande as equipes ambientais sobre a floresta amazônica. 3D low poly. AGPL-3.0. Português.
+- [**WAKALAKI**](https://gamestudio42.com.br/wakalaki/) — a vida é o rio. Leve passageiros, encomendas e carga entre comunidades ribeirinhas num rio inspirado no Madeira. 3D low poly. AGPL-3.0. Português.
+- [**Três Vias**](https://gamestudio42.com.br/3vias/) — comande um posto da patrulha rodoviária num trecho de serra no Brasil do começo dos anos 90. Estilo PS1. AGPL-3.0. Português.
+- [**BRasas**](https://gamestudio42.com.br/brasas/) — aviação agrícola brasileira em 1986, em 2D pixel art. Pilote o Seriema, pulverize talhões, desvie dos eucaliptos e pague suas dívidas. AGPL-3.0. Português.
 - [**Plot 42**](https://gamestudio42.github.io/plot42/) — Horta, Posto e Mata no próprio site; o lobby também abre Urbe, Neo Urbe, Urbe Oasis, Vazante e Sítio.
 - [**Game Studio Kids**](https://gamestudio42.github.io/gamestudio-kids/) — estúdio para crianças a partir de cinco anos desenharem e jogarem o próprio jogo. Português.
 - [**Game Studio Teen**](https://gamestudio42.github.io/gamestudio-teens/) — estúdio para leitores de cerca de dez a quinze anos escreverem regras, testarem e exportarem um HTML. Português.
 
-Sítio, os três jogos Urbe, Vazante, ASCII Racing e Horta, Posto e Mata oferecem cinco idiomas. MineBoss, Dead Sector e Coelhinho Craft Pintar têm interface em português. Noosphere está em inglês. Afterfall abre em português e também oferece inglês no menu. Void Frontier e Void Dominion seguem o navegador entre português e inglês. Prestes tem interface em português e inglês. Cada projeto mantém sua própria licença. Sítio usa AGPL-3.0-or-later para o jogo, Apache-2.0 para bibliotecas reutilizáveis e CC-BY-4.0 para arte e documentação; novos projetos seguem a política por categoria, sem migração automática dos existentes.
+Sítio, os três jogos Urbe, Vazante, ASCII Racing e Horta, Posto e Mata oferecem cinco idiomas. MineBoss, Dead Sector, Coelhinho Craft Pintar, BunnyCraft Together, Retomada, WAKALAKI, Três Vias e BRasas têm interface em português. Noosphere está em inglês. Afterfall abre em português e também oferece inglês no menu. Void Frontier e Void Dominion seguem o navegador entre português e inglês. Cada projeto mantém sua própria licença. Sítio usa AGPL-3.0-or-later para o jogo, Apache-2.0 para bibliotecas reutilizáveis e CC-BY-4.0 para arte e documentação; novos projetos seguem a política por categoria, sem migração automática dos existentes.
 
 **Seu projeto pode crescer com a comunidade Game Studio 42.** Recebemos jogos, engines, frameworks, bibliotecas, SDKs, ferramentas de desenvolvimento e agentes de IA para games, em qualquer engine ou plataforma. Participe pela **manutenção compartilhada** ou proponha **adoção comunitária**. Projetos iniciais com código podem entrar em incubação; é necessário confirmar um mantenedor antes do acolhimento. AGPL e Apache são padrões preferenciais; projetos MIT, BSD, GPL ou sob outras licenças de código aberto também podem ser acolhidos mediante avaliação. A escolha e as exceções são justificadas e registradas, sem relicenciamento automático e com créditos preservados. Os repositórios atuais mantêm suas licenças; divulgação no catálogo é avaliada separadamente.
 
@@ -504,7 +601,6 @@ Contribua com código, arte, traduções, documentação ou relatos de problemas
 Creamos juegos independientes y de código abierto para mentes curiosas. Juega gratis en el navegador o en el escritorio (Snap Store), con móvil en camino, descubre cómo funcionan y crea con nosotros.
 
 - [**Vazante**](https://gamestudio42.github.io/vazante/) — dirige escuadrones, mantén las rutas de suministro y defiende Porto Velário de la horda. Siete misiones de campaña y supervivencia en el mapa de la ciudad. Interfaz en cinco idiomas.
-- [**Prestes**](https://gamestudio42.github.io/prestes/) — una columna contra todo un país. Forma secciones de la época, despliégalas y lucha por los objetivos bajo niebla de guerra. Campaña de ocho capítulos y escaramuza. Interfaz en portugués e inglés.
 - [**Sítio**](https://gamestudio42.github.io/sitio/) — cultiva café, organiza el trabajo de las familias y transforma una granja en pueblo. Interfaz en cinco idiomas.
 - [**Urbe Oasis**](https://gamestudio42.github.io/urbe-oasis/) — agua, sombra y caravanas sostienen tu ciudad de adobe en el desierto.
 - [**Neo Urbe**](https://gamestudio42.github.io/neo-urbe/) — levanta un horizonte de neón y mantén vivas sus redes.
@@ -517,11 +613,16 @@ Creamos juegos independientes y de código abierto para mentes curiosas. Juega g
 - [**ASCII Racing**](https://gamestudio42.github.io/ascii-racing/) — carreras de combate isométricas dibujadas solo con caracteres. Tres rivales, tres vueltas. Cinco idiomas.
 - [**Noosphere**](https://gamestudio42.github.io/noosphere/) — planta ideas y míralas unirse en híbridos. Campaña de cinco capítulos o modo libre. Interfaz en inglés.
 - [**Coelhinho Craft Pintar**](https://gamestudio42.github.io/coelhinho-craft-pintar/) — mundo de bloques pacífico: pinta, construye y da zanahorias a un conejo blanco. Sin monstruos. Portugués.
+- [**BunnyCraft Together**](https://gamestudio42.com.br/bunnycraft-together/) — construye y pinta en bloques en el navegador, con una sala en línea para jugar juntos por enlace. Basado en Coelhinho Craft Pintar. Portugués.
+- [**Retomada**](https://gamestudio42.com.br/retomada/) — pilota el helicóptero, encuentra minas ilegales, aserraderos y trampas, y dirige a los equipos ambientales sobre la selva amazónica. 3D low poly. AGPL-3.0. Portugués.
+- [**WAKALAKI**](https://gamestudio42.com.br/wakalaki/) — la vida es el río. Lleva pasajeros, encargos y carga entre comunidades ribereñas en un río inspirado en el Madeira. 3D low poly. AGPL-3.0. Portugués.
+- [**Três Vias**](https://gamestudio42.com.br/3vias/) — dirige un puesto de la patrulla de carreteras en un tramo de sierra en el Brasil de comienzos de los años 90. Estilo PS1. AGPL-3.0. Portugués.
+- [**BRasas**](https://gamestudio42.com.br/brasas/) — aviación agrícola brasileña en 1986, en pixel art 2D. Pilota el Seriema, fumiga parcelas, esquiva los eucaliptos y paga tus deudas. AGPL-3.0. Portugués.
 - [**Plot 42**](https://gamestudio42.github.io/plot42/) — Horta, Posto y Mata en este sitio; el lobby también abre Urbe, Neo Urbe, Urbe Oasis, Vazante y Sítio.
 - [**Game Studio Kids**](https://gamestudio42.github.io/gamestudio-kids/) — estudio para que niños desde los cinco años dibujen y jueguen su propio juego. Portugués.
 - [**Game Studio Teen**](https://gamestudio42.github.io/gamestudio-teens/) — estudio para lectores de unos diez a quince años: reglas, pruebas y exportación a un HTML. Portugués.
 
-Sítio, los tres juegos Urbe, Vazante, ASCII Racing y Horta, Posto y Mata ofrecen cinco idiomas. MineBoss, Dead Sector y Coelhinho Craft Pintar tienen la interfaz en portugués. Noosphere está en inglés. Afterfall abre en portugués y también ofrece inglés en el menú. Void Frontier y Void Dominion siguen el navegador entre portugués e inglés. Prestes tiene la interfaz en portugués e inglés. Cada proyecto conserva su propia licencia. Sítio usa AGPL-3.0-or-later para el juego, Apache-2.0 para bibliotecas reutilizables y CC-BY-4.0 para arte y documentación; los nuevos proyectos siguen la política por categoría, sin migración automática de los existentes.
+Sítio, los tres juegos Urbe, Vazante, ASCII Racing y Horta, Posto y Mata ofrecen cinco idiomas. MineBoss, Dead Sector, Coelhinho Craft Pintar, BunnyCraft Together, Retomada, WAKALAKI, Três Vias y BRasas tienen la interfaz en portugués. Noosphere está en inglés. Afterfall abre en portugués y también ofrece inglés en el menú. Void Frontier y Void Dominion siguen el navegador entre portugués e inglés. Cada proyecto conserva su propia licencia. Sítio usa AGPL-3.0-or-later para el juego, Apache-2.0 para bibliotecas reutilizables y CC-BY-4.0 para arte y documentación; los nuevos proyectos siguen la política por categoría, sin migración automática de los existentes.
 
 **Tu proyecto puede crecer con la comunidad Game Studio 42.** Recibimos juegos, motores, frameworks, bibliotecas, SDKs, herramientas de desarrollo y agentes de IA para videojuegos, sin limitar motor ni plataforma. Ofrecemos **mantenimiento compartido** y **adopción comunitaria**. Los proyectos iniciales con código pueden entrar en incubación; se necesita un responsable confirmado antes del ingreso. AGPL y Apache son los estándares preferidos; también evaluamos proyectos MIT, BSD, GPL u otras licencias de código abierto. La elección y las excepciones se justifican y documentan, sin cambio automático de licencia y con créditos preservados. Los repositorios actuales conservan sus licencias; la promoción en el catálogo se evalúa por separado.
 
@@ -545,7 +646,6 @@ Puedes contribuir con código, arte, traducciones, documentación o informes de 
 Nous créons des jeux indépendants et open source pour les esprits curieux. Jouez gratuitement dans votre navigateur ou sur ordinateur (Snap Store), le mobile arrive bientôt, découvrez leur fonctionnement et créez avec nous.
 
 - [**Vazante**](https://gamestudio42.github.io/vazante/) — commandez des escouades, maintenez le ravitaillement et défendez Porto Velário contre la horde. Sept missions de campagne et un mode survie sur la carte de la ville. Interface en cinq langues.
-- [**Prestes**](https://gamestudio42.github.io/prestes/) — une colonne contre tout un pays. Formez des sections d'époque, déployez-les et prenez les objectifs dans le brouillard de guerre. Campagne en huit chapitres et escarmouche. Interface en portugais et en anglais.
 - [**Sítio**](https://gamestudio42.github.io/sitio/) — cultivez le café, organisez le travail des familles et transformez une ferme en village. Interface en cinq langues.
 - [**Urbe Oasis**](https://gamestudio42.github.io/urbe-oasis/) — eau, ombre et caravanes font vivre votre ville en adobe dans le désert.
 - [**Neo Urbe**](https://gamestudio42.github.io/neo-urbe/) — bâtissez un horizon néon et gardez ses réseaux en vie.
@@ -558,11 +658,16 @@ Nous créons des jeux indépendants et open source pour les esprits curieux. Jou
 - [**ASCII Racing**](https://gamestudio42.github.io/ascii-racing/) — course de combat isométrique dessinée uniquement avec des caractères. Trois rivaux, trois tours. Cinq langues.
 - [**Noosphere**](https://gamestudio42.github.io/noosphere/) — plantez des idées et regardez-les se lier en hybrides. Campagne en cinq chapitres ou mode libre. Interface en anglais.
 - [**Coelhinho Craft Pintar**](https://gamestudio42.github.io/coelhinho-craft-pintar/) — monde de blocs paisible : peignez, construisez et donnez des carottes à un lapin blanc. Sans monstres. Portugais.
+- [**BunnyCraft Together**](https://gamestudio42.com.br/bunnycraft-together/) — construisez et peignez dans un monde de blocs, avec une salle en ligne pour jouer à deux via un lien. D'après Coelhinho Craft Pintar. Portugais.
+- [**Retomada**](https://gamestudio42.com.br/retomada/) — pilotez l'hélicoptère, trouvez les mines illégales, les scieries et les pièges, et commandez les équipes environnementales au-dessus de la forêt amazonienne. 3D low poly. AGPL-3.0. Portugais.
+- [**WAKALAKI**](https://gamestudio42.com.br/wakalaki/) — la vie, c'est le fleuve. Transportez passagers, colis et marchandises entre communautés riveraines sur un fleuve inspiré du Madeira. 3D low poly. AGPL-3.0. Portugais.
+- [**Três Vias**](https://gamestudio42.com.br/3vias/) — dirigez un poste de patrouille routière sur un tronçon de montagne dans un Brésil du début des années 90. Style PS1. AGPL-3.0. Portugais.
+- [**BRasas**](https://gamestudio42.com.br/brasas/) — aviation agricole brésilienne en 1986, en pixel art 2D. Pilotez le Seriema, pulvérisez les parcelles, évitez les eucalyptus et payez vos dettes. AGPL-3.0. Portugais.
 - [**Plot 42**](https://gamestudio42.github.io/plot42/) — Horta, Posto et Mata sur ce site ; le hall ouvre aussi Urbe, Neo Urbe, Urbe Oasis, Vazante et Sítio.
 - [**Game Studio Kids**](https://gamestudio42.github.io/gamestudio-kids/) — atelier pour les enfants à partir de cinq ans : dessiner et jouer à son propre jeu. Portugais.
 - [**Game Studio Teen**](https://gamestudio42.github.io/gamestudio-teens/) — atelier pour les lecteurs d'environ dix à quinze ans : règles, tests et export HTML. Portugais.
 
-Sítio, les trois jeux Urbe, Vazante, ASCII Racing ainsi que Horta, Posto et Mata proposent cinq langues. MineBoss, Dead Sector et Coelhinho Craft Pintar ont une interface en portugais. Noosphere est en anglais. Afterfall s'ouvre en portugais et propose aussi l'anglais dans le menu. Void Frontier et Void Dominion suivent le navigateur entre portugais et anglais. Prestes a une interface en portugais et en anglais. Chaque projet conserve sa propre licence. Sítio utilise AGPL-3.0-or-later pour le jeu, Apache-2.0 pour les bibliothèques réutilisables et CC-BY-4.0 pour les illustrations et la documentation ; les nouveaux projets suivent les règles par catégorie, sans migration automatique des dépôts existants.
+Sítio, les trois jeux Urbe, Vazante, ASCII Racing ainsi que Horta, Posto et Mata proposent cinq langues. MineBoss, Dead Sector, Coelhinho Craft Pintar, BunnyCraft Together, Retomada, WAKALAKI, Três Vias et BRasas ont une interface en portugais. Noosphere est en anglais. Afterfall s'ouvre en portugais et propose aussi l'anglais dans le menu. Void Frontier et Void Dominion suivent le navigateur entre portugais et anglais. Chaque projet conserve sa propre licence. Sítio utilise AGPL-3.0-or-later pour le jeu, Apache-2.0 pour les bibliothèques réutilisables et CC-BY-4.0 pour les illustrations et la documentation ; les nouveaux projets suivent les règles par catégorie, sans migration automatique des dépôts existants.
 
 **Votre projet peut grandir avec la communauté Game Studio 42.** Nous accueillons jeux, moteurs, frameworks, bibliothèques, SDK, outils de développement et agents IA pour les jeux, sans restriction de moteur ou de plateforme. Choisissez la **maintenance partagée** ou proposez une **reprise communautaire**. Les projets avec du code peuvent entrer en incubation ; un responsable doit être confirmé avant leur accueil. AGPL et Apache sont les choix privilégiés ; les projets sous MIT, BSD, GPL ou d’autres licences open source peuvent également être accueillis après évaluation. Les choix et exceptions sont justifiés et documentés, sans changement automatique de licence et en préservant les crédits. Les dépôts actuels conservent leurs licences ; la promotion au catalogue est évaluée séparément.
 
@@ -586,7 +691,6 @@ Contribuez au code, aux illustrations, aux traductions, à la documentation ou a
 Wir entwickeln unabhängige Open-Source-Spiele für neugierige Menschen. Spiele kostenlos im Browser oder auf dem Desktop (Snap Store), Mobile folgt, entdecke den Code und entwickle mit uns.
 
 - [**Vazante**](https://gamestudio42.github.io/vazante/) — befehle deinen Trupps, sichere die Versorgung und verteidige Porto Velário gegen die Horde. Sieben Kampagnenmissionen und ein Überlebensmodus auf der Stadtkarte. Oberfläche in fünf Sprachen.
-- [**Prestes**](https://gamestudio42.github.io/prestes/) — eine Kolonne gegen ein ganzes Land. Stelle Abteilungen der Zeit auf, setze sie ab und kämpfe um die Ziele im Kriegsnebel. Kampagne in acht Kapiteln und Scharmützel. Oberfläche auf Portugiesisch und Englisch.
 - [**Sítio**](https://gamestudio42.github.io/sitio/) — baue Kaffee an, organisiere die Arbeit der Familien und lass einen Hof zum Dorf wachsen. Oberfläche in fünf Sprachen.
 - [**Urbe Oasis**](https://gamestudio42.github.io/urbe-oasis/) — Wasser, Schatten und Karawanen versorgen deine Lehmziegelstadt in der Wüste.
 - [**Neo Urbe**](https://gamestudio42.github.io/neo-urbe/) — baue eine Neon-Skyline und halte ihre Netze am Leben.
@@ -599,11 +703,16 @@ Wir entwickeln unabhängige Open-Source-Spiele für neugierige Menschen. Spiele 
 - [**ASCII Racing**](https://gamestudio42.github.io/ascii-racing/) — isometrisches Kampfrennen, nur aus Schriftzeichen gezeichnet. Drei Gegner, drei Runden. Fünf Sprachen.
 - [**Noosphere**](https://gamestudio42.github.io/noosphere/) — pflanze Ideen und sieh zu, wie sie zu Hybriden werden. Kampagne in fünf Kapiteln oder freier Modus. Oberfläche auf Englisch.
 - [**Coelhinho Craft Pintar**](https://gamestudio42.github.io/coelhinho-craft-pintar/) — friedliche Blockwelt: male, baue und gib einem weißen Hasen Karotten. Keine Monster. Portugiesisch.
+- [**BunnyCraft Together**](https://gamestudio42.com.br/bunnycraft-together/) — baue und male in einer Blockwelt im Browser, mit einem Online-Raum zum gemeinsamen Spielen per Link. Basiert auf Coelhinho Craft Pintar. Portugiesisch.
+- [**Retomada**](https://gamestudio42.com.br/retomada/) — fliege den Hubschrauber, finde illegale Minen, Sägewerke und Fallen und befehlige die Umweltteams über dem Amazonaswald. Low-Poly-3D. AGPL-3.0. Portugiesisch.
+- [**WAKALAKI**](https://gamestudio42.com.br/wakalaki/) — das Leben ist der Fluss. Bringe Passagiere, Pakete und Fracht zwischen Ufergemeinden auf einem Fluss nach dem Vorbild des Madeira. Low-Poly-3D. AGPL-3.0. Portugiesisch.
+- [**Três Vias**](https://gamestudio42.com.br/3vias/) — leite einen Posten der Straßenpatrouille auf einem Gebirgsabschnitt im Brasilien der frühen 1990er. PS1-Stil. AGPL-3.0. Portugiesisch.
+- [**BRasas**](https://gamestudio42.com.br/brasas/) — brasilianische Agrarfliegerei 1986, in 2D-Pixelart. Fliege die Seriema, sprühe die Felder, weiche den Eukalyptusbäumen aus und zahle deine Schulden. AGPL-3.0. Portugiesisch.
 - [**Plot 42**](https://gamestudio42.github.io/plot42/) — Horta, Posto und Mata auf dieser Seite; die Lobby öffnet auch Urbe, Neo Urbe, Urbe Oasis, Vazante und Sítio.
 - [**Game Studio Kids**](https://gamestudio42.github.io/gamestudio-kids/) — Werkstatt für Kinder ab fünf Jahren: eigenes Spiel zeichnen und spielen. Portugiesisch.
 - [**Game Studio Teen**](https://gamestudio42.github.io/gamestudio-teens/) — Werkstatt für Leserinnen und Leser von etwa zehn bis fünfzehn Jahren: Regeln, Test und HTML-Export. Portugiesisch.
 
-Sítio, die drei Urbe-Spiele, Vazante, ASCII Racing sowie Horta, Posto und Mata bieten fünf Sprachen. MineBoss, Dead Sector und Coelhinho Craft Pintar haben eine portugiesische Oberfläche. Noosphere ist auf Englisch. Afterfall startet auf Portugiesisch und bietet Englisch im Menü. Void Frontier und Void Dominion folgen dem Browser zwischen Portugiesisch und Englisch. Prestes hat eine Oberfläche auf Portugiesisch und Englisch. Jedes Projekt behält seine eigene Lizenz. Sítio verwendet AGPL-3.0-or-later für das Spiel, Apache-2.0 für wiederverwendbare Bibliotheken und CC-BY-4.0 für Grafik und Dokumentation; neue Projekte folgen den Vorgaben je Kategorie, ohne automatische Lizenzänderung bestehender Projekte.
+Sítio, die drei Urbe-Spiele, Vazante, ASCII Racing sowie Horta, Posto und Mata bieten fünf Sprachen. MineBoss, Dead Sector, Coelhinho Craft Pintar, BunnyCraft Together, Retomada, WAKALAKI, Três Vias und BRasas haben eine portugiesische Oberfläche. Noosphere ist auf Englisch. Afterfall startet auf Portugiesisch und bietet Englisch im Menü. Void Frontier und Void Dominion folgen dem Browser zwischen Portugiesisch und Englisch. Jedes Projekt behält seine eigene Lizenz. Sítio verwendet AGPL-3.0-or-later für das Spiel, Apache-2.0 für wiederverwendbare Bibliotheken und CC-BY-4.0 für Grafik und Dokumentation; neue Projekte folgen den Vorgaben je Kategorie, ohne automatische Lizenzänderung bestehender Projekte.
 
 **Dein Projekt kann mit der Game Studio 42 Community wachsen.** Wir begrüßen Spiele, Engines, Frameworks, Bibliotheken, SDKs, Entwicklungswerkzeuge und KI-Agenten für Spiele, unabhängig von Engine oder Plattform. Möglich sind **gemeinsame Wartung** und **Übernahme durch die Community**. Frühe Projekte mit vorhandenem Code können in die Inkubation aufgenommen werden; vorher muss eine verantwortliche Person bestätigt sein. AGPL und Apache sind die bevorzugten Standards; Projekte unter MIT, BSD, GPL oder anderen Open-Source-Lizenzen können ebenfalls nach Prüfung aufgenommen werden. Auswahl und Ausnahmen werden begründet und dokumentiert, ohne automatische Lizenzänderung und mit erhaltenen Urheberangaben. Bestehende Repository-Lizenzen bleiben erhalten; die Aufnahme in den Spielekatalog wird gesondert geprüft.
 
